@@ -17,7 +17,6 @@
       <div class="content-wrap">
         <h1>Jemish Khunt</h1>
         <h2>Software Engineer · Android &amp; Kotlin Multiplatform</h2>
-        <p>Gujarat, India</p>
         <p>I’m a software engineer with experience building and publishing Android apps and developing mobile SDKs.
           I started with Android during my computer engineering studies and continue to learn through hands-on projects.
           I enjoy breaking down practical problems and taking an idea from prototype to release.</p>
@@ -71,7 +70,7 @@
                 Supabase</p>
             </li>
             <li>
-              <p>Built a shared Android and iOS app that detects nails and previews shades on a hand photo while
+              <p>Built a nail polish try-on app that detects nails and previews shades on a hand photo while
                 preserving the original lighting and shine. Photo processing runs on the device.</p>
             </li>
             <li>
@@ -123,7 +122,7 @@
                 Navigation 3 | Offline-first | Material Design</p>
             </li>
             <li>
-              <p>Built an Android app that shows daily crop prices in Gujarat, with charts for minimum and maximum prices by crop and market.</p>
+              <p>Built an app that shows daily crop prices in Gujarat, with charts for minimum and maximum prices by crop and market.</p>
             </li>
             <li>
               <p>Used Python to collect public market prices daily and Supabase to store them. Automatically removed unused crops and records older than 100 days.</p>
@@ -146,8 +145,10 @@
                 File Management</p>
             </li>
             <li>
-              <p>Built a document scanner that uses ML Kit to detect edges and crop scans automatically. Kept UI state
-                separate from file operations with MVVM.</p>
+              <p>Used MVVM to manage UI state.</p>
+            </li>
+            <li>
+              <p>Used ML Kit to detect document edges and crop scans automatically.</p>
             </li>
             <li>
               <p>Added document categories and file organization, and built a lightweight PDF viewer library.</p>
@@ -190,7 +191,7 @@
               <p>Built an Android app for reading and listening to Bhagavad Gita verses, with translations, commentaries, and chapter summaries.</p>
             </li>
             <li>
-              <p>Cached verses and translations in Room for offline access and used Ktor and Supabase to fetch remote content.</p>
+              <p>Used Jetpack Compose and Navigation 3 for the interface, Room for local data, and Ktor and Supabase for networked data.</p>
             </li>
             <li>
               <p>Added bookmarks, scheduled notifications, shareable verse cards, and light and dark themes.</p>
@@ -257,10 +258,10 @@
                 Architecture | Animations | Material Design</p>
             </li>
             <li>
-              <p>Built a point-of-sale app with inventory tracking, PDF invoices, transaction history, and analytics.</p>
+              <p>Built a sales app with inventory tracking, PDF invoices, transaction history, and analytics.</p>
             </li>
             <li>
-              <p>Added light and dark themes, animated UI transitions, and multilingual support.</p>
+              <p>Used Hilt for dependency injection and structured the app around MVVM and Clean Architecture. Added light and dark themes, animations, and multilingual support.</p>
             </li>
             <li>
               <p>Used Supabase RPCs to handle concurrent transactions and keep data consistent for multiple users.</p>
@@ -284,7 +285,7 @@
               <p>Designed onboarding, authentication, home, search, notifications, and featured destination screens.</p>
             </li>
             <li>
-              <p>Used Compose animation APIs for navigation transitions and UI state changes.</p>
+              <p>Managed UI state and transitions with Compose animation APIs.</p>
             </li>
           </ul>
           <a class="btn" href="https://github.com/jemish-169/Travenor" target="_blank"> View
@@ -306,7 +307,7 @@
               <p>Automated run totals, strike changes, and bowler management during matches.</p>
             </li>
             <li>
-              <p>Synced live match state across devices through Firebase Realtime Database.</p>
+              <p>Used Firebase to keep match state synchronized across devices and the Navigation component to move between screens.</p>
             </li>
           </ul>
           <a class="btn" href="https://github.com/jemish-169/CricketScore" target="_blank"> View Project</a>
@@ -321,13 +322,13 @@
                 | Material Design</p>
             </li>
             <li>
-              <p>Built a Trello-style app with real-time collaboration backed by Cloud Firestore.</p>
+              <p>Built a Trello-style app in Kotlin with real-time collaboration backed by Firebase and Cloud Firestore.</p>
             </li>
             <li>
-              <p>Added authentication, board, list, and card management, and permissions for board creators and team members.</p>
+              <p>Added authentication, board and card management, and permissions for board creators and team members.</p>
             </li>
             <li>
-              <p>Organized the Android interface into activities and fragments.</p>
+              <p>Organized the Android interface into activities and fragments using Material Design.</p>
             </li>
           </ul>
           <a class="btn" href="https://github.com/jemish-169/Trello" target="_blank"> View
@@ -345,10 +346,10 @@
               <p>Built an Android weather app showing current conditions, forecasts, and astronomy data by city.</p>
             </li>
             <li>
-              <p>Used Retrofit to fetch WeatherAPI data, including hourly forecasts for the next three days.</p>
+              <p>Used Retrofit to fetch current data and three-day hourly forecasts from WeatherAPI.</p>
             </li>
             <li>
-              <p>Added animated visuals for local weather conditions.</p>
+              <p>Added animated weather visuals.</p>
             </li>
           </ul>
           <a class="btn" href="https://github.com/jemish-169/Mausam" target="_blank"> View Project</a>
@@ -385,6 +386,9 @@
               <p>Built a social app where users can post, comment, like, follow, chat, and tag other users with the Spyglass library.</p>
             </li>
             <li>
+              <p>Used MVVM to organize the Android app and Hilt for dependency injection.</p>
+            </li>
+            <li>
               <p>Used Socket.IO for real-time chat and Retrofit for REST API requests.</p>
             </li>
           </ul>
@@ -399,10 +403,10 @@
               <p>Tech stack: Android | Kotlin | XML | WebView</p>
             </li>
             <li>
-              <p>Built an Android WebView client for Google’s AI chatbot, originally known as Bard and now Gemini.</p>
+              <p>A secure webview based chat-bot to interact with Gemini AI by Google.</p>
             </li>
             <li>
-              <p>Added onboarding instructions and an in-app FAQ.</p>
+              <p>FAQ and user guide to onboard user and guide for use of chatBot.</p>
             </li>
           </ul>
           <a class="btn" href="https://github.com/jemish-169/Chat-AI" target="_blank"> View Project</a>
@@ -444,12 +448,13 @@
                   · MVI</p>
               </li>
               <li>
-                <p>Built sectioned and reels-style feeds with horizontal and vertical scrolling for the Android video SDK.
-                Centralized playback control, reused ExoPlayer instances, and preloaded and cached nearby videos.</p>
+                <p>Designed player management for the Android video SDK with ExoPlayer reuse, preloading nearby videos, caching, and centralized playback control across multiple video feeds.</p>
               </li>
               <li>
-                <p>Cut carousel-to-fullscreen transition time from ~400 ms to ~220 ms. Reused the same player and handed
-                off video rendering to keep playback continuous when entering and leaving fullscreen.</p>
+                <p>Cut carousel-to-fullscreen transition time from ~400 ms to ~220 ms by reusing the same player and handing off video rendering without interrupting playback when opening or leaving fullscreen.</p>
+              </li>
+              <li>
+                <p>Built sectioned and reels-style feeds with horizontal and vertical scrolling.</p>
               </li>
               <li>
                 <p>Built server-driven UI in Compose and player settings that let clients customize layouts, feeds, autoplay, and looping without an SDK release.</p>
@@ -483,12 +488,12 @@
                   Scanning</p>
               </li>
               <li>
-                <p>Automated nightly builds for three product flavors across three repositories with Bitbucket Pipelines,
-                  eliminating manual APK distribution and saving QA and release teams 30 minutes a day.</p>
+                <p>Built nightly CI/CD automation for 3 product flavors across 3 repositories, eliminating manual APK
+                  distribution and saving 30 minutes daily across QA and release workflows.</p>
               </li>
               <li>
-                <p>Cut POS transaction completion time by 20% across full and split payments by reducing checkout steps,
-                  parallelizing payment API calls, and persisting checkout state for recovery.</p>
+                <p>Optimized POS checkout flow with reduced click paths, parallel payment-state APIs, and local
+                  persistence-based recovery, reducing transaction completion time by 20%.</p>
               </li>
               <li>
                 <p>Implemented an internal architecture to dynamically load fragments in dialogs, bottom sheets, or
@@ -511,8 +516,8 @@
                   and fix crash sources, reducing app crashes by about 60%.</p>
               </li>
               <li>
-                <p>Built a loyalty-points feature that let food delivery customers choose among multiple discount programs,
-                  using GraphQL to retrieve program data.</p>
+                <p>Implemented loyalty points feature in a food-delivery app, supporting multiple programs and efficient
+                  data handling via GraphQL.</p>
               </li>
             </ul>
           </div>
@@ -531,11 +536,15 @@
                   &amp; Hilt · Room · Coroutines · WorkManager · AlarmManager</p>
               </li>
               <li>
-                <p>Added barcode-based search and pagination to a warehouse management app.</p>
+                <p>Improved a warehouse management app with barcode-scan enabled search and pagination, increasing
+                  operational efficiency.</p>
               </li>
               <li>
-                <p>Built Android features in Jetpack Compose and used coroutines, WorkManager, AlarmManager,
-                  push notifications, and Android storage APIs.</p>
+                <p>Applied Jetpack Compose, Coroutines and advanced architecture patterns to deliver scalable and
+                  maintainable features.</p>
+              </li>
+              <li>
+                <p>Worked with WorkManager, AlarmManager, push notifications and Android storage APIs.</p>
               </li>
             </ul>
           </div>
@@ -561,8 +570,8 @@
               </li>
               <li>
                 <p>
-                  Used React Hooks (useEffect, useState, and useContext) for UI state and effects, Formik for
-                  forms, Material UI for components, and React-Toastify for notifications.
+                  Applied React Hooks such as useEffect, useState, useContext, and React libraries: Material UI,
+                  React-Toastify, and Formik for creating the frontend.
                   <a class="btn" href="https://github.com/jemish-169/BookKart" target="_blank" rel="noopener noreferrer">View Project</a>
                 </p>
               </li>
