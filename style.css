@@ -1,20 +1,21 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
-
-:root {
-  --ink: #073042;
-  --accent: #117348;
-  --paper: #fff;
-  --tint: #f2f7f9;
-  --muted: #54646b;
-}
+/*
+COLOR PALETTE
+https://coolors.co/f7fff7-343434-2f3061-ffe66d-a1c6d7
+#F7FFF7 - almost white
+#343434 - dark gray - almost black
+#2F3061 - blue dark
+#FFE66D - yellow
+#A1C6D7 - blue light
+#186d58 - Dark green
+*/
 
 /* Global styles
 ------------------------------------*/
 body {
-  color: var(--ink);
+  color: #343434;
   margin: 0;
   padding: 0;
-  font-family: "Poppins", sans-serif;
+  font-family: "Montserrat", sans-serif;
   line-height: 1.5;
   font-size: 15px;
 }
@@ -22,22 +23,23 @@ img {
   width: 250px;
 }
 a {
-  color: var(--accent);
+  color: #ffe66d;
 }
 a:hover {
   text-decoration: none;
 }
 h1 {
-  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-size: 100px;
   line-height: 1;
 }
 h2 {
-  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-size: 45px;
 }
 h1,
 h2 {
   margin: 0;
-  font-weight: 600;
+  font-weight: 400;
+  font-family: "caveat", cursive;
 }
 .content-wrap {
   max-width: 800px;
@@ -56,7 +58,7 @@ h3 {
 }
 .divider > section {
   padding: 25px 0px;
-  border-bottom: 1px dashed var(--ink);
+  border-bottom: 1px dashed #343434;
 }
 .divider > section:last-of-type {
   border-bottom: none;
@@ -65,19 +67,19 @@ h3 {
 /* Profile
 ------------------------------------*/
 header {
-  background: var(--ink);
-  color: var(--paper);
+  background: #2f3061;
+  color: #f7fff7;
 }
 
 /* Technical Skills
 -----------------------------------*/
 .skills {
-  background: var(--tint);
-  color: var(--ink);
+  background: #edf2fb;
+  color: #0d3184;
 }
 .skills .divider > section {
   padding: 5px 0px;
-  border-bottom: 0px dashed var(--ink);
+  border-bottom: 0px dashed #343434;
 }
 .skill-item {
   overflow: hidden;
@@ -89,7 +91,7 @@ header {
 /* Profile Links
 -----------------------------------*/
 .profile-link-sec {
-  background: var(--ink);
+  background: #66727a;
   color: #ffffff;
 }
 .profile-links {
@@ -105,35 +107,35 @@ header {
 /* Projects
 ------------------------------------*/
 .projects {
-  background: var(--paper);
-  color: var(--accent);
+  background: #f7fff7;
+  color: #186d58;
 }
 .projects a {
-  color: var(--ink);
+  color: #2f3061;
 }
 .projects .btn {
-  color: var(--paper);
-  background: var(--ink);
+  color: #f7fff7;
+  background: #2f3061;
   padding: 8px;
   text-decoration: none;
   border-radius: 4px;
 }
 .projects .btn:hover {
-  background: var(--accent);
+  background: rgba(47, 48, 97, 80%);
 }
 .play-store-btn {
   color: #ffffff !important;
-  background: var(--accent) ;
+  background: #189353 ;
   padding: 8px;
   text-decoration: none;
   border-radius: 4px;
 }
 .play-store-btn:hover {
-  background: var(--accent);
+  background: #219358;
 }
 .project-item img {
   margin-right: 40px;
-  background: var(--accent);
+  background: #186d58;
   border-radius: 5px;
   padding: 5px;
 }
@@ -145,32 +147,32 @@ header {
 }
 .project-date {
   font-size: 0.95em;
-  color: var(--muted);
+  color: #888;
 }
 
 /* Minor Projects
 ------------------------------------*/
 .minor-projects {
-  background: var(--tint);
+  background: #f0f1e4;
 }
 .minor-projects a {
-  color: var(--accent);
+  color: #49612f;
 }
 .minor-projects .btn {
   color: #fcfff7;
-  background: var(--accent);
+  background: #40612f;
   padding: 8px;
   text-decoration: none;
   border-radius: 4px;
 }
 .minor-projects .btn:hover {
-  background: var(--accent);
+  background: rgba(79, 97, 47, 0.8);
 }
 
 /* Work Experience
 ------------------------------------*/
 .work-experience {
-  background: var(--tint);
+  background: #9fd1e8;
 }
 .work-experience .btn {
   color: #000;
@@ -180,13 +182,13 @@ header {
 /* Certificates & Achievements
 ------------------------------------*/
 .certificates {
-  background: var(--paper);
+  background: #e6f3fa;
 }
 
 /* Education
 ------------------------------------*/
 .education {
-  background-color: var(--tint);
+  background-color: #ffe66d;
   background-size: cover;
   background-position: top right;
   color: #000;
@@ -199,11 +201,8 @@ header {
 /* Contact Info
 ------------------------------------*/
 footer {
-  background: var(--ink);
-  color: var(--paper);
-}
-footer a {
-  color: var(--paper);
+  background: #343434;
+  color: #f7fff7;
 }
 .contact-list {
   list-style-type: none;
@@ -242,7 +241,7 @@ footer a {
 @media screen and (max-width: 749px) {
   h1 {
     text-align: center;
-    font-size: clamp(2.5rem, 8vw, 3rem);
+    font-size: 75px;
     line-height: 0.9;
     margin-bottom: 20px;
   }
